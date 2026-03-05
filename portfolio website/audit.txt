@@ -1,0 +1,61 @@
+Performance / Accessibility / Security – Initial Notes
+=====================================================
+
+Scope: Initial project scaffolding for Casper Gutteling’s multi-style frontend portfolio.
+
+------------------------------------------------------
+Performance
+------------------------------------------------------
+
+- Static HTML/CSS/JS structure (no heavy frameworks) is performance-friendly by default.
+- Recommended best practices to keep:
+  - Load non-critical scripts with `defer`.
+  - Keep CSS modular and avoid large unused utility frameworks.
+  - Use `loading="lazy"` on non-critical images (e.g., project thumbnails).
+  - Use SVG icons instead of bitmap icons where possible.
+  - Consider responsive images (`srcset`) for large hero/preview images.
+- When deploying:
+  - Enable gzip or Brotli compression on the server.
+  - Set appropriate cache headers for static assets (CSS/JS/images).
+
+------------------------------------------------------
+Accessibility (a11y)
+------------------------------------------------------
+
+- Plan:
+  - Use semantic HTML landmarks (`header`, `nav`, `main`, `section`, `footer`).
+  - Provide descriptive text for the language selector and carousel controls via ARIA.
+  - Ensure focus states for all interactive elements are visible and meet contrast requirements.
+  - Respect `prefers-reduced-motion` and provide an additional manual toggle to reduce motion.
+- After customizing content and colors:
+  - Run Lighthouse and/or axe DevTools in the browser.
+  - Manually test:
+    - Keyboard-only navigation.
+    - Screen reader basic navigation (headings, landmarks, links, forms).
+
+------------------------------------------------------
+Security & Privacy
+------------------------------------------------------
+
+- Do not add real secrets, API keys, or private endpoints to the repo.
+- Contact form:
+  - Is frontend-only by default; server-side processing must validate and sanitize input.
+  - Add spam protection (honeypot field, simple challenge question, or CAPTCHA) before production use.
+- Consider adding security headers at deployment time:
+  - `Content-Security-Policy` (CSP) to restrict script, style, font and image sources.
+  - `X-Content-Type-Options: nosniff`
+  - `Referrer-Policy: strict-origin-when-cross-origin`
+  - `X-Frame-Options: DENY` (unless you explicitly need framing).
+- Serve the site over HTTPS only.
+
+------------------------------------------------------
+Next Review
+------------------------------------------------------
+
+Once the three style variants are added with HTML/CSS/JS:
+
+- Revisit this `audit.txt` to:
+  - List any specific large assets or animations that might affect performance.
+  - Confirm that carousel ARIA attributes and keyboard support match best practices.
+  - Document any third-party resources (fonts, analytics) and their privacy implications.
+

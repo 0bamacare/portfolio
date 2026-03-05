@@ -1,0 +1,35 @@
+{
+  "projects": [
+    {
+      "title": "Interactive Portfolio Experience",
+      "slug": "interactive-portfolio-experience",
+      "shortDescription": "A responsive, animation-rich portfolio experience showcasing frontend skills and micro-interactions.",
+      "longDescription": "This project highlights a modern frontend portfolio with multiple visual themes, a11y-focused navigation, and a multilingual interface. It demonstrates component-based CSS, lazy-loaded media, and a fully accessible projects carousel.",
+      "previewImage": "assets/images/{{PROJECT_1_PREVIEW}}",
+      "liveUrl": "https://{{PROJECT_1_LIVE_URL}}",
+      "repoUrl": "https://{{PROJECT_1_REPO_URL}}",
+      "techTags": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "title": "Dashboard UI Prototype",
+      "slug": "dashboard-ui-prototype",
+      "shortDescription": "A clean dashboard UI with cards, charts, and responsive layout components.",
+      "longDescription": "A conceptual dashboard interface focused on layout systems, visual hierarchy, and responsive grids. It emphasizes accessible color usage, keyboard-friendly widgets, and reusable UI patterns suitable for complex web applications.",
+      "previewImage": "assets/images/{{PROJECT_2_PREVIEW}}",
+      "liveUrl": "https://{{PROJECT_2_LIVE_URL}}",
+      "repoUrl": "https://{{PROJECT_2_REPO_URL}}",
+      "techTags": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "title": "Experimental Motion Playground",
+      "slug": "experimental-motion-playground",
+      "shortDescription": "A collection of subtle motion experiments and micro-interactions for the modern web.",
+      "longDescription": "This playground explores motion principles such as easing, staggered animations, and scroll-triggered reveals. All animations respect prefers-reduced-motion and include a manual toggle to disable motion-heavy effects.",
+      "previewImage": "assets/images/{{PROJECT_3_PREVIEW}}",
+      "liveUrl": "https://{{PROJECT_3_LIVE_URL}}",
+      "repoUrl": "https://{{PROJECT_3_REPO_URL}}",
+      "techTags": ["HTML", "CSS", "JavaScript"]
+    }
+  ]
+}
+
